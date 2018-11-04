@@ -1,6 +1,6 @@
 ## Non-Functional Requirements
 
-| Issue | Functional requirement                                                                            |
+| Issue | Non-Functional requirement                                                                            |
 |-------|---------------------------------------------------------------------------------------------------|
 |  [#13](https://github.com/theFaustus/cinema-booking-system/issues/13)     | System shall notify the user about every successful or failed attempt of an operation |
 |  [#14](https://github.com/theFaustus/cinema-booking-system/issues/14)     | System shall allow booking of the ticket from 3 days before    |
