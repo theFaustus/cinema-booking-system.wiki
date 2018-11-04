@@ -6,6 +6,7 @@
 * See the [Non-Functional requirements](https://github.com/theFaustus/cinema-booking-system/wiki/Non-Functional-Requirements)
 * See the [Viewpoint catalogue](https://github.com/theFaustus/cinema-booking-system/wiki/Viewpoint-catalogue)
 * See the [Perspective catalogue](https://github.com/theFaustus/cinema-booking-system/wiki/Perspective-catalogue) 
+* See the [Interface specifications](https://github.com/theFaustus/cinema-booking-system/wiki/Interface-specifications) 
 
 ***
 ### Intro
