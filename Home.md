@@ -1,4 +1,3 @@
-# Welcome to the cinema-booking-system wiki!
 ### Contents:
 
 * Intro
