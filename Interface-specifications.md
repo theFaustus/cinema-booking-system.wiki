@@ -1,2 +1,2 @@
-##Interface specifications
+## Functional Requirements
 
