@@ -1,5 +1,4 @@
 ## Viewpoint catalogue
-***
 ### Functional Viewpoint
 * Components & Connector View
 ![Functional](https://image.ibb.co/dpbhJL/GNEB4cB.png)
