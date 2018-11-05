@@ -7,9 +7,8 @@
 * Entity-Relationship View
 
 n/a
-* Class View
-
-n/a
+* Class Top Level Domain View
+![](https://i.imgur.com/7NSU0fb.png)
 ### Deployment Viewpoint
 * Runtime Platform View
 
