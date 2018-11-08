@@ -15,4 +15,4 @@
 
 ### Deployment Viewpoint
 * Runtime Platform View
-![](https://i.imgur.com/pOYOoQW.png)
+![](https://i.imgur.com/JR2TBVP.png)
