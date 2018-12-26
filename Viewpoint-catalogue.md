@@ -5,7 +5,7 @@
 
 ### Informational Viewpoint
 * Entity-Relationship View
-![](https://i.imgur.com/OgqMc9b.png)
+![](https://i.imgur.com/XLEocSG.png)
 * Class Top Level Domain View
 ![](https://i.imgur.com/ex8slOT.png)
 * Class Top Level Service View
