@@ -2,6 +2,7 @@
 
 * Intro
 * Scope and mission
+* See the [How to?](https://github.com/theFaustus/cinema-booking-system/wiki/How-to)
 * See the [Functional requirements](https://github.com/theFaustus/cinema-booking-system/wiki/Functional-Requirements)
 * See the [Non-Functional requirements](https://github.com/theFaustus/cinema-booking-system/wiki/Non-Functional-Requirements)
 * See the [Viewpoint catalogue](https://github.com/theFaustus/cinema-booking-system/wiki/Viewpoint-catalogue)
