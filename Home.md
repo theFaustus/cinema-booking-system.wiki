@@ -8,6 +8,7 @@
 * See the [Viewpoint catalogue](https://github.com/theFaustus/cinema-booking-system/wiki/Viewpoint-catalogue)
 * See the [Perspective catalogue](https://github.com/theFaustus/cinema-booking-system/wiki/Perspective-catalogue) 
 * See the [Interface specifications](https://github.com/theFaustus/cinema-booking-system/wiki/Interface-specifications) 
+* See the [Liquibase](https://github.com/theFaustus/cinema-booking-system/wiki/Liquibase) 
 
 ***
 ### Intro
