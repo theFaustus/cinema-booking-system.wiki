@@ -7,11 +7,11 @@
 * Entity-Relationship View
 ![](https://i.imgur.com/XLEocSG.png)
 * Class Top Level Domain View
-![](https://i.imgur.com/ex8slOT.png)
+![](https://i.imgur.com/zphnic7.png)
 * Class Top Level Service View
-![](https://i.imgur.com/HKMf9HU.png)
+![](https://i.imgur.com/cnL1kcw.png)
 * Class Top Level Repository View
-![](https://i.imgur.com/eRQrdcG.png)
+![](https://i.imgur.com/OqTasFO.png)
 
 ### Deployment Viewpoint
 * Runtime Platform View
