@@ -1,7 +1,15 @@
 ## Security
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
+These instructions will get you a brief understanding of how the security is configured.
 
 ### How it works
+The general concept behind a token-based authentication system is simple. Allow users to enter their username and password in order to obtain a token which allows them to fetch a specific resource - without using their username and password. Once their token has been obtained, the user can offer the token - which offers access to a specific resource for a time period - to the remote site.
+
+### Registration
+![](https://i.imgur.com/ennE81E.png)
+
+### Authentication
+![](https://i.imgur.com/F6VQ00J.png)
+
 1. Run [Intellij IDEA 2016 (Any other version)](https://www.jetbrains.com/idea/).
 2. Open it and:
    1. File -> Project from existing sources.
