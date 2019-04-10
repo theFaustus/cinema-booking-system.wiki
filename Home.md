@@ -10,7 +10,7 @@
 * See the [Interface specifications](https://github.com/theFaustus/cinema-booking-system/wiki/Interface-specifications) 
 * See the [Liquibase](https://github.com/theFaustus/cinema-booking-system/wiki/Liquibase)
 * See the [Security](https://github.com/theFaustus/cinema-booking-system/wiki/Security)  
- * About the [Admin features](https://github.com/theFaustus/cinema-booking-system/wiki/Admin-features)  
+  * About the [Admin features](https://github.com/theFaustus/cinema-booking-system/wiki/Admin-features)  
 
 ***
 ### Intro
