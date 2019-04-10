@@ -6,7 +6,8 @@ The general concept behind a token-based authentication system is simple. Allow 
 
 ### User Roles
 * ROLE_USER - Customer role.
-* ROLE_ADMIN - Administrator role which manages the website.
+* ROLE_ADMIN - Administrator role which manages the website. See more about [admin features](https://github.com/theFaustus/cinema-booking-system/wiki/Admin-features)  
+
 
 ### Registration
 ![](https://i.imgur.com/ennE81E.png)
