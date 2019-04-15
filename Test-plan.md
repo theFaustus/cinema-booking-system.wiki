@@ -1,3 +1,30 @@
+## Getting Started
+**Cucumber** is a testing approach which supports Behavior Driven Development (BDD). It explains the behavior of the application in a simple English text using Gherkin language. 
+**Selenium** is an automation tool for Functional Testing of the web-based application. Selenium supports different language like java, ruby, python C#, etc.
+
+### Prerequisites
+1. Checkout the cucumber tests project from [GitHub](https://github.com/theFaustus/cbs-cucumba)
+2. Run [Intellij IDEA 2016 (Any other version)](https://www.jetbrains.com/idea/).
+3. Open it and:
+   1. File -> Project from existing sources.
+   2. Browse to the location of extracted project.
+   3. Choose Maven as an building tool.
+   4. Click Finish.
+4. Create/Edit the configurations
+   1. Click on Create Configurations
+   2. Choose Cucumber Java
+   3. Define the _Main class:_ `cucumber.api.cli.Main`
+   4. Define the _Glue:_ `Steps`
+   5. Define the _Feature or folder path:_ `D:/projects/cbs-cucumba/src/test/resources/FeatureFiles` (path to your features files)
+   6. Define the _Program arguments:_ `--plugin org.jetbrains.plugins.cucumber.java.run.CucumberJvmSMFormatter --monochrome`
+   7. Hit ok.
+
+### Running
+1. Run the configurations created earlier and check the results.
+
+### Online test results
+[Results](https://51920a4b-82b8-4b1b-bb45-05b9660a1c94.htmlpasta.com/)
+
 # Test Case 1 - [Check source](https://github.com/theFaustus/cbs-cucumba/blob/master/src/test/resources/FeatureFiles/userLogin.feature):
 ***
 ### Feature to be tested: 
