@@ -13,9 +13,9 @@
 * See the [Security](https://github.com/theFaustus/cinema-booking-system/wiki/Security)  
   * About the [Admin features](https://github.com/theFaustus/cinema-booking-system/wiki/Admin-features)
 * See the [Android Client](https://github.com/theFaustus/cinema-booking-system/wiki/Android-Client)
-  * About [Authentication]()
-  * About [Interface specs]()
-  * About [Caching]()
+  * About [Authentication](https://github.com/theFaustus/cinema-booking-system/wiki/Android-Authentication)
+  * About [Interface specs](https://github.com/theFaustus/cinema-booking-system/wiki/Android-Interface-Specs)
+  * About [Caching](https://github.com/theFaustus/cinema-booking-system/wiki/Android-Caching)
 
 ***
 ### Intro
