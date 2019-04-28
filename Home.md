@@ -11,7 +11,11 @@
 * See the [Liquibase](https://github.com/theFaustus/cinema-booking-system/wiki/Liquibase)
 * See the [Test plan](https://github.com/theFaustus/cinema-booking-system/wiki/Test-plan)
 * See the [Security](https://github.com/theFaustus/cinema-booking-system/wiki/Security)  
-  * About the [Admin features](https://github.com/theFaustus/cinema-booking-system/wiki/Admin-features)  
+  * About the [Admin features](https://github.com/theFaustus/cinema-booking-system/wiki/Admin-features)
+* See the [Android Client](https://github.com/theFaustus/cinema-booking-system/wiki/Android-Client)
+  * About [Authentication]()
+  * About [Interface specs]()
+  * About [Caching]()
 
 ***
 ### Intro
