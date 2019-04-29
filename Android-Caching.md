@@ -1,7 +1,7 @@
 ## Android Caching
 
 Caching was implemented on the OkHttp3 level via its cache mechanism.
-The OkHttp3 caches HTTP and HTTPS responses to the filesystem so they may be reused, saving time and bandwidth.
+The OkHttp3 caches HTTP and HTTPS responses to the filesystem so they may be reused, saving time and bandwidth. So whenever a request is made, the interceptors added to the retrofit services will query the cache dir.
 
 ### Caching Policy
 
