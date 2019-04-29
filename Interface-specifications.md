@@ -1,18 +1,29 @@
 ## Interface specifications
 
-| Endpoint identifier |	Method |	Description |	Message Details |
+| Endpoint identifier |	Method |	Method |	Message Details |
 |-------|-----|-----|-----|
-|  `@PostMapping(value = "/rest/v1/login")`     | POST | Logs in a user |   n/a  |   
-|  `@PostMapping(value = "/rest/v1/register")`     | POST | Registers in a user |   n/a  |   
-|  `@GetMapping(value = "/rest/v1/attendAttemptHistory/{encryptedOrderId}", produces = "application/json")`     | GET | Returns the attend attempt history |   n/a  |   
-|  `@PostMapping(value = "rest/v1/validate", produces = "application/json")`     | POST | Validates a ticket |   n/a  |   
-|  `@PostMapping(value = "/rest/v1/bookSeat")`     | POST | Books a seat for a movie |   n/a  |   
-|  `@GetMapping(value = "/rest/v1/adminProfile")`     | GET | Obtains the administrator profile |   n/a  |   
-|  `@GetMapping(value = "rest/v1/userProfile")`     | GET | Obtains the user profile |   n/a  |   
-|  `@PostMapping(value = "/rest/v1/disableUser")`     | POST | Block an user |   n/a  |   
-|  `@PostMapping(value = "/rest/v1/enableUser")`     | POST | Enables an user |   n/a  |   
-|  `@GetMapping(value = "rest/v1/search")`     | GET | Get movies based on criterias |   n/a  |   
-
-
-
+|  `@PostMapping(value = "/v1/api/auth/sign-in")`     | POST | authenticateUser |   n/a  |   
+|  `@PostMapping(value = "/v1/api/auth/sign-up")`     | POST | registerUser |   n/a  |   
+|  `@GetMapping(value = "/v1/api/halls")`     | GET | getAllHals |   n/a  |   
+|  `@PostMapping(value = "/v1/api/halls")`     | POST | addHall |   n/a  |   
+|  `@GetMapping(value = "/v1/api/halls/{hallId}/")`     | GET | getHallById |   n/a  |   
+|  `@DeleteMapping(value = "/v1/api/halls/{hallId}/")`     | DELETE | deleteHallById |   n/a  |   
+|  `@GetMapping(value = "/v1/api/halls/{hallId}/seats")`     | GET | getSeatsByHallId |   n/a  |   
+|  `@PostMapping(value = "/v1/api/movie-sessions")`     | POST | addMovieSession |   n/a  |   
+|  `@GetMapping(value = "/v1/api/movie-sessions/{movieSessionId}/")`     | GET | getMovieSessionById |   n/a  |   
+|  `@DeleteMapping(value = "/v1/api/movie-sessions/{movieSessionId}/")`     | DELETE | deleteMovieSessionById |   n/a  |   
+|  `@PostMapping(value = "/v1/api/movie-sessions/{movieSessionId}/booked-movies")`     | POST | bookMovie |   n/a  |   
+|  `@GetMapping(value = "/v1/api/movies")`     | GET | getAllMovies |   n/a  |  
+|  `@PostMapping(value = "/v1/api/movies")`     | POST | addMovie |   n/a  |    
+|  `@GetMapping(value = "/v1/api/movies/{movieId}/")`     | GET | getMovieById |   n/a  |
+|  `@GetMapping(value = "/v1/api/movies/{movieId}/sessions")`     | GET | getAllMovieSessionsByMovieId |  n/a |
+|  `@DeleteMapping(value = "/v1/api/movies/{movieId}/sessions")`     | DELETE | deleteAllMovieSessionsByMovieId |  n/a |
+|  `@GetMapping(value = "/v1/api/users")`     | GET | getAllUsers |  n/a |
+|  `@PutMapping(value = "/v1/api/users/{userId}/")`     | PUT | updateUser |  n/a |
+|  `@DeleteMapping(value = "/v1/api/users/{userId}/")`     | DELETE | deleteUser |  n/a |
+|  `@GetMapping(value = "/v1/api/users/{userId}/booked-tickets")`     | GET | getBookedTickets |  n/a |
+|  `@PostMapping(value = "/v1/api/users/{userId}/disable")`     | POST | disableUser |  n/a |
+|  `@PostMapping(value = "/v1/api/users/{userId}/enable")`     | POST | enableUser |  n/a |
+|  `@GetMapping(value = "/v1/api/users/{username}/")`     | GET | getByUsername |  n/a |
+|  `@PostMapping(value = "/v1/api/validation")`     | POST | allowAttenderIn |  n/a |
  
