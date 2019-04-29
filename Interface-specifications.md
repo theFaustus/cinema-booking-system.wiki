@@ -26,4 +26,7 @@
 |  `@PostMapping(value = "/v1/api/users/{userId}/enable")`     | POST | enableUser |  n/a |
 |  `@GetMapping(value = "/v1/api/users/{username}/")`     | GET | getByUsername |  n/a |
 |  `@PostMapping(value = "/v1/api/validation")`     | POST | allowAttenderIn |  n/a |
+|  `@GetMapping(value = "/v1/api/attend-attempt-history/{encryptedOrderId}")`     | GET | getAttendAttemptHistory |  n/a |
+
+
  
