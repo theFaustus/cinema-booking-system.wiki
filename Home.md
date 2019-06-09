@@ -17,7 +17,7 @@
   * About [Interface specs](https://github.com/theFaustus/cinema-booking-system/wiki/Android-Interface-Specs)
   * About [Caching](https://github.com/theFaustus/cinema-booking-system/wiki/Android-Caching)
 * See the [Arduino](https://github.com/theFaustus/cinema-booking-system/wiki/Arduino)
-  * About [Scheme](https://github.com/theFaustus/cinema-booking-system/wiki/Scheme)
+  * About [Scheme](https://github.com/theFaustus/cinema-booking-system/wiki/Arduino-Scheme)
 
 ***
 ### Intro
