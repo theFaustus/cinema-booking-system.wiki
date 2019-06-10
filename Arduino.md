@@ -27,3 +27,8 @@ And the following calls regarding the post declarative actions:
 * post - always - `HTTP://board_IP/xmas/`
 * post - success - `HTTP://board_IP/ok/` 
 * post - failure - `HTTP://board_IP/nok/`
+
+### To use with Jenkins:
+* If you are deploying in local area network, then change the ip in Jenkins pipeline to the corresponding one.
+* If you are deploying in cloud, then you`re going to need NGROK to expose the your local ip and use the ngrok public domain in the Jenkins pipeline.
+
